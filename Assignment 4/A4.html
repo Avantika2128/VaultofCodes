@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Editkaro.in | Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <h1>Editkaro.in</h1>
+    <p class="subtitle">Creative Video Editing Showcase</p>
+
+    <div class="filters">
+        <button onclick="filterSelection('all')">All</button>
+        <button onclick="filterSelection('short')">Short Videos</button>
+        <button onclick="filterSelection('gaming')">Gaming</button>
+        <button onclick="filterSelection('football')">Football</button>
+        <button onclick="filterSelection('ads')">Ads</button>
+    </div>
+
+    <div class="Portfolio">
+    <!--Same demo video used for internship  project; not a real client video -->
+        <div class="card short">
+        <video controls playsinline preload="metadata">
+        <source src="video.mp4" type="video/mp4">
+        </video>
+            <h3>Short Form Edit</h3>
+            <p>Instagram reel style short video edit.</p>
+        </div>
+
+        <div class="card gaming">
+        <video controls playsinline preload="metadata">
+        <source src="video.mp4" type="video/mp4">
+        </video>
+            <h3>Gaming Montage</h3>
+            <p>High energy gaming montage edit.</p>
+        </div>
+
+        <div class="card football">
+        <video controls playsinline preload="metadata">
+        <source src="video.mp4" type="video/mp4">
+        </video>
+            <h3>Football Edit</h3>
+            <p>Cinematic football highlight edit.</p>
+        </div>
+
+        <div class="card ads">
+        <video controls playsinline preload="metadata">
+        <source src="video.mp4" type="video/mp4">
+        </video>
+            <h3>eCommerce Ad</h3>
+            <p>Product promotional advertisement video.</p>
+        </div>
+
+        <div class="card gaming">
+        <video controls playsinline preload="metadata">
+        <source src="video.mp4" type="video/mp4">
+        </video>
+            <h3>Gaming Highlights</h3>
+            <p>Action-packed gaming edit.</p>
+        </div>
+
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
